@@ -4,4 +4,4 @@ Welcome to the Weakling wiki!
 
 [General concepts](https://github.com/Nightspeller/Weakling/wiki/General-concepts)
 
-[Thoughts about general story line, subject to change](https://github.com/Nightspeller/Weakling/wiki/General-concepts)
+[Thoughts about general story line, subject to change](https://github.com/Nightspeller/Weakling/wiki/Thoughts-about-general-story-line,-subject-to-change)
