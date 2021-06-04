@@ -2,4 +2,4 @@ Welcome to the Weakling wiki!
 
 [Battle system overview](https://github.com/Nightspeller/Weakling/wiki/Battle-system-overview)
 
-[General concepts](https://github.com/Nightspeller/Weakling/wiki/General-contepts)
+[General concepts](https://github.com/Nightspeller/Weakling/wiki/General-concepts)
